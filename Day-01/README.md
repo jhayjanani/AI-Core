@@ -1,42 +1,52 @@
-\# Day-01 Assignment
+\# Day-01 Assignments
 
 
 
-\## Topic: Multi-Turn Conversation using Groq
+\## Assignment 1: Multi-Turn Conversation using Groq
 
 
 
-\### Objective
-
-To connect Python with an LLM and create a multi-turn conversation.
+\*\*File:\*\* `3\_groq\_chat.py`
 
 
 
-\### Concepts Covered
+\- Integrated Python with Groq using the LLM library.
 
-1\. LLM integration
+\- Created a multi-turn conversation.
 
-2\. System prompts
-
-3\. Conversation objects
-
-4\. Multi-turn conversations
+\- Used system prompts and conversation memory.
 
 
 
-\### Technologies Used
+\## Assignment 2: Groq API using Requests
+
+
+
+\*\*File:\*\* `groq\_requests.py`
+
+
+
+\- Connected Python directly to the Groq API.
+
+\- Used the Python Requests library.
+
+\- Sent HTTP POST requests.
+
+\- Used JSON payload and API authentication.
+
+\- Received AI-generated responses.
+
+
+
+\## Technologies Used
 
 \- Python
 
 \- Groq API
 
-\- LLM Library
+\- Requests
 
-\- GPT-OSS 120B
+\- JSON
 
-
-
-\### Python File
-
-3\_groq\_chat.py
+\- GPT-OSS 120B / supported Groq model
 
