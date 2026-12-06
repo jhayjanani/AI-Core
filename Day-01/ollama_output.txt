@@ -1,0 +1,8 @@
+﻿An LLM (Large Language Model) is a computer program that's really good at understanding and generating human language. It's like a super-smart, virtual assistant that can:
+
+* Read and understand written text
+* Understand the meaning of words and phrases
+* Respond to questions and prompts
+* Even generate new text, like writing a story or a conversation
+
+Think of it like a really advanced robot that can "talk" to humans in a way that feels natural and conversational. But instead of being a physical robot, it's just a computer program that runs on powerful computers.
